@@ -1,0 +1,30 @@
+"""Central configuration for La Widgeterie analysis."""
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+RAW_DATA_DIR = PROJECT_ROOT / "data" / "raw"
+IMAGE_DIR = PROJECT_ROOT / "images"
+REPORT_DIR = PROJECT_ROOT / "reports"
+
+YEARS = range(2020, 2025)
+YEAR_FILE_PATTERN = "supply_data_{year}.xlsx"
+WHOLESALER_FILE = "stores.xlsx"
+
+BONUS_PLAN_START_YEAR = 2022
+BONUS_PLAN_ANNUAL_COST_EUR = 250_000
+PLANT_MONTHLY_CAPACITY_UNITS = 190_000
+MARGIN_RATE = 0.30
+SKU_UNDER_REVIEW = "SKU-9325"
+SKU_RETIREMENT_ANNUAL_SAVINGS_EUR = 150_000
+AFFECTED_WHOLESALERS = (
+    "Pichon",
+    "Bourgeois",
+    "De Sousa",
+    "Bruneau Coulon S.A.",
+)
+CARPENTIER_NAME = "Carpentier"
+BACKUP_PARTNER_NAME = "Payet"
+BACKUP_AGREEMENT_ANNUAL_COST_EUR = 15_000
+CARPENTIER_FAILURE_PROBABILITY = 0.25
+RETENTION_WITHOUT_AGREEMENT = 0.30
+RETENTION_WITH_AGREEMENT = 0.80

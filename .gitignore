@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Jupyter outputs are intentionally stripped before committing when possible
+
+# Local data and generated outputs
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.csv
+!data/raw/README.md
+reports/*.pdf
+reports/*.docx
+images/*.png
+images/*.jpg
+images/*.jpeg
+
+# Secrets and local environment
+.env
+.env.*
+.DS_Store
