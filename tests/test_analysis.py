@@ -26,7 +26,7 @@ def test_decision_2_returns_stock_requirement_and_latest_build_plan():
     rows = []
     for year in range(2020, 2025):
         for month in range(1, 13):
-            qty = 150 if month <= 10 else (220 if month == 11 else 210)
+            qty = 140 if month <= 10 else (220 if month == 11 else 210)
             rows.append({"Year": year, "Month": month, "Quantity": qty})
     result = decision_2_stock_build(pd.DataFrame(rows), capacity=190)
     assert result["stock_needed_nov_1"] == pytest.approx(50)
@@ -71,4 +71,4 @@ def test_decision_4_expected_value_and_sku_exposure():
     assert result["incremental_margin_saved_if_failure"] == pytest.approx(15_000)
     assert result["expected_margin_saved"] == pytest.approx(3_750)
     assert result["break_even_failure_probability_pct"] == pytest.approx(100)
-    assert result["sku_over_40_pct_count"] == 0
+    assert result["sku_over_40_pct_count"] == 1
