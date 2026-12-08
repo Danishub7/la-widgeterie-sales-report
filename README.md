@@ -2,7 +2,6 @@
 
 **Python · pandas · NumPy · Matplotlib · Supply Chain Analytics · Decision Support**
 
-[![Open notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Danishub7/la-widgeterie-sales-report/blob/main/notebooks/01_decision_analysis.ipynb)
 
 A reproducible case-study analysis that consolidates five years of wholesaler transactions and answers four management decisions: sales incentives, seasonal inventory, SKU portfolio rationalization, and customer credit-risk mitigation.
 
